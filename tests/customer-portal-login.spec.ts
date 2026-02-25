@@ -30,8 +30,7 @@ for (const credentials of users) {
     });
 
     await test.step('Validate profile section', async () => {
-      await dashboardPage!.profileLocator.waitFor({ state: 'visible', timeout: 25000 });
-    //   await expect(dashboardPage!.profileLocator).toBeVisible();
+      await dashboardPage!.profileLocator.waitFor({ state: 'visible', timeout: 15000 });
       await expect(dashboardPage!.pageCardLocator).toContainText(credentials.expectedDisplayName);
       await expect(dashboardPage!.pageCardLocator).toContainText(credentials.email);
     });
