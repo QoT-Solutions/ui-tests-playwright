@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "email": "your-email@example.com",
+      "password": "YourPassword123!",
+      "expectedDisplayName": "Your Display Name"
+    },
+    {
+      "email": "another-user@example.com",
+      "password": "AnotherPassword456!",
+      "expectedDisplayName": "Another User"
+    }
+  ]
+}
